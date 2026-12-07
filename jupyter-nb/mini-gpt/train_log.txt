@@ -1,0 +1,39 @@
+EVAL step    0 | train 4.1802 | val 4.1807 |     3s  [saved best.pt]
+   sample:  | CocinU-cz':uFJgSFBnQe,lMNo!YHnEqpoBX-ITdrsfsqdOqzX,oI?imfuuQ | E. | G$Pa,Pzem.iyb;XQqSMVDc:eLU'.gYHDx vO
+step    0 | batch loss 4.1559 | lr 1.00e-05 | grad norm 5.04
+step  100 | batch loss 2.5961 | lr 1.00e-03 | grad norm 1.56
+step  200 | batch loss 2.3947 | lr 9.94e-04 | grad norm 1.06
+EVAL step  250 | train 2.4353 | val 2.4400 |    26s  [saved best.pt]
+   sample:  | OLUNPUK: | Fat: | Den avan whas taleld cat taver, sof thigt, | Co. | UARPlsres! | Cue brmbe we. | YDL: | III y AUM
+step  300 | batch loss 2.3726 | lr 9.76e-04 | grad norm 1.20
+step  400 | batch loss 2.3751 | lr 9.46e-04 | grad norm 1.48
+EVAL step  500 | train 2.2816 | val 2.3148 |    48s  [saved best.pt]
+   sample:  | CAF Id fruthmpean. | MONG | BUND: | YIiton d hat sy, | A--sand fragherdave, cins, | Say cou oy gest, bertinkd 
+step  500 | batch loss 2.2673 | lr 9.05e-04 | grad norm 1.61
+step  600 | batch loss 2.1798 | lr 8.55e-04 | grad norm 1.36
+step  700 | batch loss 2.1081 | lr 7.96e-04 | grad norm 1.47
+EVAL step  750 | train 2.0872 | val 2.1517 |    72s  [saved best.pt]
+   sample:  | AROL pampecon kis we my mutterse chold vocin'd: | Don thu lor vine stoalle beng nome, dister you bod | s
+step  800 | batch loss 2.0590 | lr 7.31e-04 | grad norm 1.37
+step  900 | batch loss 2.0084 | lr 6.60e-04 | grad norm 1.47
+EVAL step 1000 | train 1.9762 | val 2.0488 |    92s  [saved best.pt]
+   sample:  | MEORDI: | Warle; my throre whord ben, so coutse son. |  | CAULINCE: | Hy by-ay net a stoin cous fare. |  | MEELY
+step 1000 | batch loss 1.9112 | lr 5.87e-04 | grad norm 1.41
+step 1100 | batch loss 1.9200 | lr 5.13e-04 | grad norm 1.52
+step 1200 | batch loss 1.7526 | lr 4.40e-04 | grad norm 1.65
+EVAL step 1250 | train 1.8844 | val 1.9751 |   109s  [saved best.pt]
+   sample:  | DUCET: | You therime vion are altle of dich reased bour | Whord? |  | LUCHUMPRLARINGEN: | Nown, you woRl, dite
+step 1300 | batch loss 1.8304 | lr 3.69e-04 | grad norm 1.68
+step 1400 | batch loss 1.8189 | lr 3.04e-04 | grad norm 1.71
+EVAL step 1500 | train 1.8045 | val 1.9287 |   125s  [saved best.pt]
+   sample:  | ESCIO: | Fnetn; it will ken a a'er take of ou; O, | withis king arenty your shath suce thereas, | Maness h
+step 1500 | batch loss 1.7978 | lr 2.45e-04 | grad norm 1.71
+step 1600 | batch loss 1.8274 | lr 1.95e-04 | grad norm 1.72
+step 1700 | batch loss 1.7387 | lr 1.54e-04 | grad norm 1.64
+EVAL step 1750 | train 1.7542 | val 1.8846 |   144s  [saved best.pt]
+   sample:  | Which erbice, more excelfess ut han as trumans. | That he weer made Lorder shange, 'The wormt event: | F
+step 1800 | batch loss 1.8043 | lr 1.24e-04 | grad norm 1.67
+step 1900 | batch loss 1.7649 | lr 1.06e-04 | grad norm 1.89
+EVAL step 2000 | train 1.7453 | val 1.8888 |   168s
+   sample:  | UCIO: | As, Herchard, wh | Befity thou comper is enoughms! | Now my astainy god fain'd rights wouondour sh
+done in 168s, best val 1.8846
