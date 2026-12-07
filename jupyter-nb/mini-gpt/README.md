@@ -4,14 +4,24 @@ A character-level GPT built from scratch in PyTorch on Tiny Shakespeare, in one 
 
 ## Run
 
-Tested with Python 3.12 on an Intel Mac (CPU). torch 2.2.2 has no Python 3.13 build.
+Needs Python 3.12. `requirements.txt` pins the versions used on an Intel Mac (CPU);
+other platforms may need different pins. Run from this directory:
 
     python3.12 -m venv .venv
     .venv/bin/pip install -r requirements.txt
     .venv/bin/jupyter lab mini_gpt.ipynb
 
-The notebook downloads the corpus into `data/` and writes `best.pt` and `train_log.txt`.
+Then choose **Run > Restart Kernel and Run All Cells**. The notebook downloads the corpus,
+trains, and writes `data/input.txt`, `best.pt` and `train_log.txt`. Training took
+under 3 minutes here; the whole notebook takes longer.
+Step 0 uses macOS commands (`sysctl`, `system_profiler`) and prints blanks or fails elsewhere.
 
+`data.py`, `model.py` and `bigram.py` are a standalone version of the first three steps.
+After the notebook has downloaded the corpus:
+
+    .venv/bin/python bigram.py
+
+Seeds are fixed, but timings and the last digits of losses can differ between machines.
 The saved outputs come from an interactive session. The notebook has not been
 re-run top to bottom in a fresh kernel as a single pass.
 
