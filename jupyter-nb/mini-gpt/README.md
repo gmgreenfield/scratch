@@ -36,7 +36,18 @@ re-run top to bottom in a fresh kernel as a single pass.
 
 Training took 168 s on an i7-9750H.
 
+## Experiment: dropout 0.2
+
+Same seed and 2,000-step schedule. Prediction: validation loss would improve. It got worse.
+
+| dropout | best val | train at step 2000 | val at step 2000 | gap |
+|---|---|---|---|---|
+| 0.0 | 1.885 | 1.745 | 1.889 | 0.143 |
+| 0.2 | 2.062 | 2.001 | 2.063 | 0.063 |
+
+One run each, so this says nothing about longer training or other dropout rates.
+
 ## Status
 
 Covers data, tokenizer, bigram baseline, the GPT, sanity checks, training and sampling.
-Experiments and a glossary are not done yet.
+One experiment (dropout) is done. A glossary is not written yet.
